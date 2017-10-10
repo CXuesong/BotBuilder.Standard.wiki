@@ -15,6 +15,6 @@ There are currently several branches in the repository, in the order of creation
 ## Issues
 Issues and PRs are welcomed. However, before you open an issue, keep in mind that this set of packages are ported, so it could be possible that problems that appears in your application might be caused by the upstream repository. If you are not sure about this, I am glad to help in any case, but please, get prepared for some terrible delay 🙈 Again, keep in mind that I provide no guarantee on the stability of the packages, from any aspects.
 
-Even if you are going to report the problem in Microsoft's repository, please make sure the problem can be reproduced on ASP.NET (not ASP.NET Core) with official BotFramework packages. Thanks for your understanding.
+Even if you are going to report the problem in Microsoft's repository, please make sure the problem can be reproduced on ASP.NET (not ASP.NET Core) with official BotBuilder packages. Thanks for your understanding.
 
 Finally, I hope you have fun with Microsoft's Bot Framework with .NET on your favorite OS.
