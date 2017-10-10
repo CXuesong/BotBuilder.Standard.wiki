@@ -6,4 +6,8 @@ This repository contains unofficially ported versions of BotBuilder. By using th
 
 This repository maintained by an individual who intended to make a bot out of this. Sadly, he's currently busy with his real life, which means it would be some time before he had a chance to taste the BotBuilder running on Linux. Fortunately, with the new directory structure, it's relatively easy (I hope so) to just fetch and merge from Microsoft's official master branch without almost any conflicts.
 
-
+## The branches
+There are currently several branches in the repository, in the order of creation
+* [`portable`](https://github.com/CXuesong/BotBuilder.Standard/tree/portable) [.NET Core 1.0] [\[Notes\]](https://github.com/CXuesong/BotBuilder.Standard/blob/portable/CSharp/README_PORTABLE.md): The very first attempt.
+* [`netcore2`](https://github.com/CXuesong/BotBuilder.Standard/tree/netcore2) [.NET Core 2.0] [\[Notes\]](https://github.com/CXuesong/BotBuilder.Standard/blob/netcore2/CSharp/README_NETCORE2.md): .
+* [`netcore20+net45`](https://github.com/CXuesong/BotBuilder.Standard/tree/netcore20+net45) [.NET Core 2.0/.NET 4.5]: .
