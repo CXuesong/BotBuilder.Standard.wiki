@@ -12,6 +12,14 @@ There are currently several branches in the repository, in the order of creation
 * [`netcore2`](https://github.com/CXuesong/BotBuilder.Standard/tree/netcore2) [.NET Core 2.0] [\[Notes\]](https://github.com/CXuesong/BotBuilder.Standard/blob/netcore2/CSharp/README_NETCORE2.md): Reintroduced binary serialization with some surrogate hacks that makes `BinaryFormatter` work with `Type`s, `Delegate`s, etc, taking the place of `Newtonsoft.Json`.
 * [`netcore20+net45`](https://github.com/CXuesong/BotBuilder.Standard/tree/netcore20+net45) [.NET Core 2.0/.NET 4.5]: The latest & active branch. I copied the branch from `netcore20@CXuesong/BotBuilder` fork. It seems that [Microsoft/BotBuilder#3472](https://github.com/Microsoft/BotBuilder/pull/3472) might not be so easily merged. I remastered the polyfills to keep the original solution structure intact, while the new multi-targeted projects/solution shared most of the source files with the original ones. The basic idea is the same as `netcore2` branch, but I believe this branch is more resilient to the merges from Microsoft's official reposiory.
 
+## Getting started
+
+This following instructions apply to `netcore20+net45` branch.
+
+There is no `ConfigurationManager` in ASP.NET Core, so I added `SettingsUtils.AttachConfiguration` and you need to call it upon initialization of the website (e.g. in `Startup.ConfigureServices`). This change will make sure the rest of SDK can be migrated seamlessly to ASP.NET Core.
+
+I have migrated `BotAuthenticationAttribute` to ASP.NET Core. Now you can place it on your controller classes the same way when you are working with ASP.NET. When used along with Bot.Builder, the invocations of `UseBotAuthentication` can be removed in your Startup.Configure methods. See an ASP.NET Core example for reference.
+
 ## Issues
 Issues and PRs are welcomed. However, before you open an issue, keep in mind that this set of packages are ported, so it could be possible that problems that appears in your application might be caused by the upstream repository. If you are not sure about this, I am glad to help in any case, but please, get prepared for some terrible delay 🙈 Again, keep in mind that I provide no guarantee on the stability of the packages, from any aspects.
 
