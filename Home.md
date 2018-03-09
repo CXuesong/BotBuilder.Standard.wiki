@@ -1,3 +1,6 @@
+> Since MSFT has started to actively develop [Bot Builder SDK v4](https://github.com/Microsoft/botbuilder-dotnet), it's suggested that you switch to the official next-generation of bot builder framework where possible.
+
+
 Welcome to the BotBuilder.Standard wiki!
 
 This repository contains my current as well as previous attempts to make [`Microsoft/BotBuilder`](https://github.com/Microsoft/BotBuilder) work on .NET Core, which will consequently enables you to run the bots on Linux. To begin with, the repository is just a fork from Microsoft's, but later I thought it was almost impossible that I could merge my huge & dirty commits back to the official repository. So this repository is now just detached to a stand-alone one.
